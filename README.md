@@ -1,0 +1,1 @@
+# git-config---global-user.name-Anderson-Silva-git-config---global-user.email-seu-email-exemplo.com-
